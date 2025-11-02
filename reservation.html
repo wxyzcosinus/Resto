@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Réservation-RestaurantLeDonbori</title>
+  <link rel="stylesheet" href="reservation.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Restaurant Donbori</h1>
+    <span class="important">Cuisine japonaise authentique</span>
+  </header>
+  <nav>
+    <a href="/index.html">acceuil</a>
+    <a href="/index.html#menu">menu</a>
+    <a href="/reservation.html">réservations</a>
+    <a href="index.html#commande">commande</a>
+    <a href="index.html#contact">contact</a>
+  </nav>
+  <main>
+    <section id="reservation">
+      <h2>Réservez votre expérience Donbori</h2>
+      <p>Garantissez votre place pour un voyage culinaire inoubliable</p>
+      <div class="reservation-info">
+        <h3>Horaires de service</h3>
+        <ul>
+          <li>
+            <strong>Déjeuner</strong>
+            <span>Mardi à Dimanche:11h30 à 14h30</span>
+            <p>Dernière réservation à 14h30</p>
+          </li>
+          <li>
+            <strong>Dîner</strong>
+            <span>Mardi à Dimanche :18h30 à 02h30</span>
+            <p>Fermé les lundis</p>
+          </li>
+        </ul>
+      </div>
+      <div class="reservation-container">
+    <!-- En-tête de réservation -->
+    <header class="reservation-header">
+        <h1>Créez Votre Expérience Donburi Sur Mesure</h1>
+        <p>Chaque détail compte pour rendre votre moment inoubliable</p>
+        <div class="header-actions">
+            <button class="btn-primary">🎌 COMMENCER LA PERSONNALISATION</button>
+            <button class="btn-secondary">🚀 RÉSERVER SANS PERSONNALISATION</button>
+        </div>
+    </header>
+
+    <!-- Options rapides -->
+    <section class="quick-options">
+        <h2>Options Rapides</h2>
+        <div class="options-grid">
+            <!-- Carte option intime -->
+            <div class="option-card" data-type="intime">
+                <div class="option-icon">👥</div>
+                <h3>Table Intime "Sakura"</h3>
+                <p>2-4 personnes - Coin tamisé, ambiance romantique</p>
+                <button class="btn-select" data-option="intime">CHOISIR</button>
+            </div>
+
+            <!-- Carte option famille -->
+            <div class="option-card" data-type="famille">
+                <div class="option-icon">👨‍👩‍👧‍👦</div>
+                <h3>Espace Famille "Fuji"</h3>
+                <p>4-6 personnes - Confort familial, espace sécurisé</p>
+                <button class="btn-select" data-option="famille">CHOISIR</button>
+            </div>
+
+            <!-- Carte option groupe -->
+            <div class="option-card" data-type="groupe">
+                <div class="option-icon">🎉</div>
+                <h3>Salon Groupe "Samouraï"</h3>
+                <p>6-8 personnes - Espace semi-privatif, service dédié</p>
+                <button class="btn-select" data-option="groupe">CHOISIR</button>
+            </div>
+
+            <!-- Carte option traditionnel -->
+            <div class="option-card" data-type="traditionnel">
+                <div class="option-icon">🎎</div>
+                <h3>Espace Traditionnel "Zen"</h3>
+                <p>2-6 personnes - Tatami authentique, ambiance sereine</p>
+                <button class="btn-select" data-option="traditionnel">CHOISIR</button>
+            </div>
+        </div>
+
+        <div class="custom-link">
+            <a href="#custom-form">🎯 Ou personnaliser entièrement votre expérience</a>
+        </div>
+    </section>
+
+    <!-- Formulaire de personnalisation -->
+    <form class="customization-form" id="custom-form">
+        <!-- Section nombre de personnes -->
+        <div class="form-section">
+            <h3>👥 Nombre de personnes</h3>
+            <div class="input-group">
+                <select class="form-select" name="nombre_personnes" required>
+                    <option value="">Choisissez le nombre...</option>
+                    <option value="1">1 personne</option>
+                    <option value="2">2 personnes</option>
+                    <option value="3">3 personnes</option>
+                    <option value="4">4 personnes</option>
+                    <option value="5">5 personnes</option>
+                    <option value="6">6 personnes</option>
+                    <option value="7">7 personnes</option>
+                    <option value="8">8 personnes</option>
+                    <option value="9">9 personnes</option>
+                    <option value="10">10 personnes</option>
+                </select>
+                <div class="help-text">Pour plus de 10 personnes, contactez-nous directement</div>
+            </div>
+        </div>
+
+        <!-- Section type d'espace -->
+        <div class="form-section">
+            <h3>🏮 Type d'Espace</h3>
+            <div class="checkbox-group">
+                <label class="checkbox-label">
+                    <input type="radio" name="espace" value="salon">
+                    <span class="checkmark"></span>
+                    Salon Principal - Âme vibrante de Donburi
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="radio" name="espace" value="tatami">
+                    <span class="checkmark"></span>
+                    Espace Tatami - Immersion traditionnelle authentique
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="radio" name="espace" value="intime">
+                    <span class="checkmark"></span>
+                    Coin Intime - Lumière douce et discrétion
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="radio" name="espace" value="famille">
+                    <span class="checkmark"></span>
+                    Zone Famille - Confort et praticité
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="radio" name="espace" value="privatif">
+                    <span class="checkmark"></span>
+                    Salon Privatif - Événements exclusifs
+                </label>
+            </div>
+        </div>
+
+        <!-- Section ambiance sonore -->
+        <div class="form-section">
+            <h3>🎵 Ambiance Sonore</h3>
+            <div class="checkbox-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" name="ambiance[]" value="musique">
+                    <span class="checkmark"></span>
+                    Musique Japonaise Douce - Notes traditionnelles apaisantes
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" name="ambiance[]" value="calme">
+                    <span class="checkmark"></span>
+                    Environnement Calme - Conversation privilégiée
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" name="ambiance[]" value="animee">
+                    <span class="checkmark"></span>
+                    Ambiance Animée - Énergie et convivialité
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" name="ambiance[]" value="live">
+                    <span class="checkmark"></span>
+                    Soirée Musicale Live - Performances occasionnelles
+                </label>
+            </div>
+        </div>
+
+        <!-- Section confort et environnement -->
+        <div class="form-section">
+            <h3>❄️ Confort et Environnement</h3>
+            <div class="checkbox-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" name="confort[]" value="climatisation">
+                    <span class="checkmark"></span>
+                    Climatisation - Fraîcheur optimale
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" name="confort[]" value="ventilation">
+                    <span class="checkmark"></span>
+                    Ventilation Naturelle - Air pur et circulation
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" name="confort[]" value="lumiere_naturelle">
+                    <span class="checkmark"></span>
+                    Lumière Naturelle - Éclairage du jour
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" name="confort[]" value="eclairage_ambiance">
+                    <span class="checkmark"></span>
+                    Éclairage d'Ambiance - Lumières tamisées
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" name="confort[]" value="vue_jardin">
+                    <span class="checkmark"></span>
+                    Vue Jardin Japonais - Tranquillité visuelle
+                </label>
+            </div>
+        </div>
+
+        <!-- Section équipements spéciaux -->
+        <div class="form-section">
+            <h3>♿ Équipements Spéciaux</h3>
+            <div class="checkbox-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" name="equipements[]" value="pmr">
+                    <span class="checkmark"></span>
+                    Accès PMR - Accessibilité totale
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" name="equipements[]" value="chaise_haute">
+                    <span class="checkmark"></span>
+                    Chaise Haute - Confort des plus petits
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" name="equipements[]" value="prise">
+                    <span class="checkmark"></span>
+                    Prise Électrique - Recharge appareils
+                </label>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" name="equipements[]" value="wifi">
+                    <span class="checkmark"></span>
+                    Wi-Fi Premium - Connexion haut débit
+                </label>
+            </div>
+        </div>
+
+        <!-- Section occasion spéciale -->
+        <div class="form-section">
+            <h3>💝 Occasion Spéciale</h3>
+            <div class="textarea-group">
+                <textarea class="form-textarea" name="occasion" placeholder="Anniversaire, romance, affaires, célébration... Dites-nous en plus sur votre moment spécial"></textarea>
+            </div>
+        </div>
+
+        <!-- Actions du formulaire -->
+        <div class="form-actions">
+            <button type="submit" class="btn-submit">🎌 VALIDER MES PRÉFÉRENCES</button>
+            <button type="reset" class="btn-reset">🔄 TOUT EFFACER</button>
+        </div>
+    </form>
+
+    <!-- Aperçu de la sélection -->
+    <div class="preview-section">
+        <h3>Aperçu de Votre Sélection</h3>
+        <div class="preview-content">
+            <p id="selection-preview">Aucune sélection pour le moment</p>
+        </div>
+        <div class="preview-actions">
+            <button class="btn-continue" disabled>📅 CHOISIR DATE ET HEURE</button>
+        </div>
+    </div>
+
+    <!-- Section assistance -->
+    <div class="assistance-section">
+        <p>❓ Incertain ? Notre équipe vous conseille :</p>
+        <div class="assistance-buttons">
+            <button class="btn-call">📞 PARLER À UN CONSEILLER</button>
+            <button class="btn-simple">🚀 RÉSERVER SIMPLE</button>
+        </div>
+
+        <!-- Vérification des disponibilités -->
+        <div class="availability-check">
+            <h4>Vérifier les disponibilités pour ce soir :</h4>
+            <div class="date-inputs">
+                <select class="time-picker">
+                    <option value="">Choisir l'heure</option>
+                    <option value="19:00">19:00</option>
+                    <option value="19:30">19:30</option>
+                    <option value="20:00">20:00</option>
+                    <option value="20:30">20:30</option>
+                    <option value="21:00">21:00</option>
+                    <option value="21:30">21:30</option>
+                </select>
+                <button class="btn-check">🔍 VÉRIFIER</button>
+            </div>
+            <div class="availability-result" id="availability-result">
+                <!-- Les résultats apparaîtront ici -->
+            </div>
+        </div>
+    </div>
+</div>
+    </section>
+  </main>
+  <script src="reservation.js"></script>
+</body>
+
+</html>
